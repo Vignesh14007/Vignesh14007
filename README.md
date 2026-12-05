@@ -4,7 +4,7 @@ I'm **VIGNESHWARAN S*, a pre-final year **AI developer** studying B.Tech IT at K
 
 🤖 I build LLM and agentic AI apps that solve real problems.
 
-🛠️ **My stack:** Python, Java, FastAPI, PostgreSQL, React, Ollama, Llama 3, Gemini, n8n, Docker
+🛠️ **My stack:** Python, Java, FastAPI, SQL, React, Ollama, n8n, Docker
 
 🚀 **What I've built:**
 - 🛡️ [**Sovereign AI Workbench**](https://github.com/Vignesh14007/sovereign-ai): on-premise agentic multimodal AI platform (SIH 2026)
