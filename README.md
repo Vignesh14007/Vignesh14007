@@ -1,6 +1,6 @@
 ## Hey there! 👋
 
-I'm **VIGNESHWARAN S*, a pre-final year **AI developer** studying B.Tech IT at KEC.
+I'm **VIGNESHWARAN S**, a pre-final year **AI developer** studying B.Tech IT at KEC.
 
 🤖 I build LLM and agentic AI apps that solve real problems.
 
