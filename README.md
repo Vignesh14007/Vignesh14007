@@ -11,7 +11,7 @@ I'm **VIGNESHWARAN S*, a pre-final year **AI developer** studying B.Tech IT at K
 - ⚡ [**Smart Grid GenAI**](https://github.com/Vignesh14007/smart-grid-genai): ask power grid data questions in plain English, get SQL answers
 - 📄 [**Thittam Ready**](https://github.com/Vignesh14007/thittam-ready): AI agent that checks scholarship documents for mismatches before you apply
 - 📅 [**CLUE**](https://github.com/Vignesh14007/CLUE): AI daily planner that schedules tasks and sends email reminders
-- ✅ **TDO**: full-stack task manager (React + FastAPI + PostgreSQL)
+- ✅ [**TDO**](https://github.com/Vignesh14007/TDO): full-stack task manager (React + FastAPI + PostgreSQL)
 
 🌐 **Website:** [VIGNESHWARAN](https://vigneshwarans.me)
 
